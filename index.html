@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5-oy 11-dars</title>
+    <style></style>
+  </head>
+  <body>
+    <div class="none" id="loader">
+      <span class="loader"></span>
+    </div>
+    <a href="./pages/add.html">Qo'shish</a>
+
+    <ul id="todosContainer"></ul>
+
+    <dialog id="editModal">
+      <form method="dialog">
+        <button>❌</button>
+      </form>
+      <form id="form">
+        <div>
+          <input type="text" placeholder="Sarlavha yozing.." name="title" />
+        </div>
+        <div>
+          <textarea name="text" placeholder="Izoh.."></textarea>
+        </div>
+        <div>
+          <select name="status">
+            <option value="active">Faol</option>
+            <option value="completed">Tugallangan</option>
+            <option value="archived">Arxivlangan</option>
+            <option value="rejected">Bekor qilingan</option>
+            <option value="pending" selected>Kutayotgan</option>
+          </select>
+        </div>
+        <div>
+          <button type="reset">Bekor qilish</button>
+          <button type="submit">Tasdiqlash</button>
+        </div>
+      </form>
+    </dialog>
+
+    <template id="cardTemplate">
+      <li>
+        <h3 class="js-title"></h3>
+        <p class="js-text"></p>
+        <p class="js-status"></p>
+        <div>
+          <button class="js-edit">Edit</button>
+          <button class="js-delete">Delete</button>
+        </div>
+      </li>
+    </template>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
